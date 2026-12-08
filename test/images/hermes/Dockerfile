@@ -4,7 +4,7 @@
 # dependency by version and SHA-256 in requirements.txt (generated from requirements.in with
 # `uv pip compile --generate-hashes --exclude-newer <7 days ago>`; Dependabot: pip). Licence: MIT.
 # The full Python image already has git, curl and CA certificates (no apt).
-FROM docker.io/library/python:3.13.18-bookworm@sha256:cc55e4ded9c95f6ce2133b3d096db43f214d280c2a8af65d83e246c8fa7d168c
+FROM docker.io/library/python:3.15.1-bookworm@sha256:2734c1683bd937b316f31b18972026302f155f0ffd932b329811d2e3a8450775
 COPY requirements.txt /opt/agent/requirements.txt
 # --require-hashes: pip refuses anything not listed with its hash.
 RUN python -m venv /opt/agent/venv \
